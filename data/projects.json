@@ -1,0 +1,38 @@
+[
+  {
+    "project_id": "HL-2024-017",
+    "client": "NBFC X",
+    "keywords": ["nbfc", "loan origination"],
+    "name": "Digital Loan Origination Platform",
+    "industry": "Financial services",
+    "status": "Completed, in support retainer",
+    "duration_weeks": 16,
+    "team_size": 7,
+    "budget": "INR 60-80 lakh",
+    "tech_stack": ["React", "React Native", "NestJS", "FastAPI", "PostgreSQL", "AWS"]
+  },
+  {
+    "project_id": "HL-2023-008",
+    "client": "Client R (retail chain)",
+    "keywords": ["client r", "retail", "demand forecast"],
+    "name": "Demand Forecasting and Replenishment",
+    "industry": "Retail",
+    "status": "Completed",
+    "duration_weeks": 26,
+    "team_size": 5,
+    "budget": "INR 40-50 lakh",
+    "tech_stack": ["Python", "LightGBM", "Airflow", "BigQuery", "React", "Google Cloud"]
+  },
+  {
+    "project_id": "HL-2025-004",
+    "client": "Client H (clinic network)",
+    "keywords": ["client h", "clinic", "appointment assistant"],
+    "name": "Patient Appointment Assistant",
+    "industry": "Healthcare",
+    "status": "Live",
+    "duration_weeks": 10,
+    "team_size": 4,
+    "budget": "INR 25-35 lakh",
+    "tech_stack": ["Python", "FastAPI", "Open-source LLM", "WhatsApp Business API", "Azure"]
+  }
+]
