@@ -10,7 +10,7 @@ Everything runs on your own computer with free, open-source models.
 - It refuses questions that have nothing to do with the documents, such as "What is 2+2?".
 - It understands messy questions. A question with spelling mistakes or in Hinglish is turned into a clear search query first.
 - It replies to greetings, such as "Hi", "Good morning" or "Thanks".
-- It remembers the last few turns of the chat, and your name, role and team until you press "Forget me".
+- It remembers the last few turns of the chat, and your name, role and team until you delete `data/user_memory.json`.
 
 ## Install (only once)
 
@@ -119,7 +119,7 @@ The last command checks only the guardrails, in about 2 minutes.
 Copy `.env.example` to `.env` and add your own keys. Never commit `.env`.
 The keys are read only at the start, so stop the chat page and run it again after you change `.env`.
 With keys, your questions, the document text, the answers and your saved name are sent to Langfuse.
-"Forget me" does not delete them there. Without keys, nothing is sent.
+Deleting `data/user_memory.json` does not delete them there. Without keys, nothing is sent.
 
 ## Known limits
 

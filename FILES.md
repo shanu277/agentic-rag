@@ -16,7 +16,7 @@ Each Python file has one job. `app.py` starts the rest, and `config.py` holds th
 
 | File | What it does | Main functions | Open it to change |
 | --- | --- | --- | --- |
-| `app.py` | Shows the chat page and the sidebar: splitter choice, upload, file list, delete, memory slider and "Forget me" | `show_message()` | How the page looks |
+| `app.py` | Shows the chat page and the sidebar: splitter choice, upload, file list, delete and memory slider | `show_message()` | How the page looks |
 | `bot.py` | Runs all the steps for one question, asks Llama and picks out the sources | `answer_question()`, `call_llm()`, `find_sources()` | The rules given to Llama (`RULES`) |
 | `agent.py` | Lets Llama choose the tools for a question, runs them, and writes the answer from what they found | `answer_with_agent()`, `collect_information()`, `run_tool()` | The agent's rules (`AGENT_RULES`) and tools |
 | `ingest.py` | Reads PDF, .md and .txt files, cuts them into chunks and saves them in Chroma. Also checks, adds and deletes uploaded files | `build_database()`, `split_into_chunks()`, `add_file()`, `delete_file()` | How documents are read or cut |

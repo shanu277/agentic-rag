@@ -140,15 +140,3 @@ if question:
     bot_message = {"role": "assistant", "text": answer, "sources": sources, "tool_used": tool_used}
     st.session_state.messages.append(bot_message)
     show_message(bot_message)
-
-st.sidebar.subheader("What I know about you")
-if user_facts:
-    for key, value in user_facts.items():
-        st.sidebar.text(f"{key}: {value}")
-else:
-    st.sidebar.caption("Nothing yet. Try: My name is Riya")
-
-if st.sidebar.button("Forget me", help="Deletes the saved facts and clears this chat"):
-    save_memory({})
-    st.session_state.messages = []
-    st.rerun()
